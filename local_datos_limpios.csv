@@ -1,0 +1,6 @@
+cliente_id,nombre,email,pais,venta_id,fecha_compra,producto,cantidad,precio_unitario,total_venta
+101,REINHARD FEARON,rein.fearon@email.com,Argentina,201,2023-03-15,Laptop,1,1200.0,1200.0
+102,NICKI DRAGGE,email_vacio@sistema.com,México,202,2023-04-10,Mouse,2,25.5,51.0
+103,ANDEREA MADRELL,and.mad@email.com,Chile,203,2023-05-05,Teclado,1,45.0,45.0
+104,DUANE BROCKWAY,duane.brock@email.com,Perú,204,2023-06-20,Monitor,1,300.0,300.0
+105,CONSTANTA MACMICHAEL,email_vacio@sistema.com,Colombia,205,2023-07-18,Silla Gamer,1,150.0,150.0
