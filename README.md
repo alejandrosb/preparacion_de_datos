@@ -6,7 +6,7 @@ Este proyecto se centra en la **preparación de datos** para su posterior análi
 
 ## Tareas Principales
 
-1.  **Estandarización de Datos:** 
-2.  **Limpieza de Datos:**
-3.  **Estructuración de Datos:**
-4.  **Integración de Datos de Múltiples Fuentes:**
+1.  **Estandarización de Datos** 
+2.  **Limpieza de Datos**
+3.  **Estructuración de Datos**
+4.  **Integración de Datos de Múltiples Fuentes**
